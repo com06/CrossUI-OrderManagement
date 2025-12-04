@@ -12,26 +12,26 @@ xui.Class('App', 'xui.Module',{
                 xui.create("xui.APICaller")
                 .setHost(host,"api_list")
                 .setQueryURL("{xui.constant.request_url}")
-                .setProxyType("auto")
                 .setQueryArgs({
                     "key" : "orders",
                     "paras" : {
                         "action" : "list"
                     }
                 })
+                .setProxyType("auto")
             );
             
             append(
                 xui.create("xui.APICaller")
                 .setHost(host,"api_del")
                 .setQueryURL("{xui.constant.request_url")
-                .setProxyType("auto")
                 .setQueryArgs({
                     "key" : "orders",
                     "paras" : {
                         "action" : "delete"
                     }
                 })
+                .setProxyType("auto")
             );
             
             append(
@@ -273,44 +273,6 @@ xui.Class('App', 'xui.Module',{
                 .setHeight("4.444444444444445em")
                 .setRight("0.35555555555555557em")
                 .setPanelBgClr("transparent")
-            );
-            
-            host.ctl_pane13.append(
-                xui.create("xui.UI.Label")
-                .setHost(host,"ctl_slabel53")
-                .setLeft("32.888888888888886em")
-                .setTop("2.4em")
-                .setCaption("Powered by ")
-                .setCustomStyle({
-                    "KEY" : {
-                        "font-style" : "italic"
-                    }
-                })
-            );
-            
-            host.ctl_pane13.append(
-                xui.create("xui.UI.Image")
-                .setHost(host,"ctl_image25")
-                .setLeft("39.111111111111114em")
-                .setTop("1.511111111111111em")
-                .setSrc("http://www.crossui.com/img/logo2.png")
-                .onClick([
-                    {
-                        "desc" : "open",
-                        "type" : "other",
-                        "target" : "url",
-                        "args" : [
-                            "http://www.crossui.com"
-                        ],
-                        "method" : "open--_blank",
-                        "event" : 1
-                    }
-                ])
-                .setCustomStyle({
-                    "KEY" : {
-                        "cursor" : "pointer"
-                    }
-                })
             );
             
             host.ctl_pane13.append(
